@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/presentation.html", "destination": "/index.html" }
+  ]
+}
